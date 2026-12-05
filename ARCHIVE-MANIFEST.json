@@ -1,0 +1,9 @@
+{
+  "name": "BMS-Quests",
+  "repo": "BMS-Quests",
+  "live": false,
+  "artifact": null,
+  "source_root": "G:\\CodexBuilds\\quests-mc26-2-20261030\\work\\quests-source",
+  "source_files": [],
+  "scope": "Minecraft 26.2 local compatibility build source"
+}
